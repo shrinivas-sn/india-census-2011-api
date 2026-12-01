@@ -15,3 +15,29 @@ Decisions for `india-census-2011-api`. Written before the code that follows them
     - Catalog `166243` (`https://www.data.gov.in/catalog/villagetown-wise-primary-census-abstract-2011-manipur`): Manipur CD Block PCA (`PCA_CDB_1401_F_Census.xls`)
   - GODL Clause 3 permits worldwide, royalty-free, non-exclusive derivative products and services; Clause 4 requires prominent attribution and dataset URLs/URIs.
 - **Manifest (`api.json`):** `deploy.*` is `null`, `repo` is `null`, `routes` is `[]`, and `submission.targets` is `[]` pre-deploy.
+
+## 2026-12-01 — Design & Data Contract Decisions (Stage 4a)
+
+- **Manipur Senapati Reconciliation (GODL Catalog `166243`):**
+  - Initial 2013 MDDS file `PCA1400_2011_MDDS.xls` excluded 3 subdivisions of Senapati (`14`/`272`), giving `193,744` instead of `479,148` (and India `1,210,569,573` instead of final `1,210,854,977`).
+  - Rather than serving the incomplete 2013 Senapati figure, `ingest/` reconciles Senapati (`Total`, `Rural`, `Urban`) by summing all 6 Senapati CD Blocks from GODL Catalog `166243` (`PCA_CDB_1401_F_Census.xls`), applies the exact delta across all 85 raw indicators to Senapati (`272`), Manipur (`14`), and India (`00`), verifies `SUM(states) === India` and `SUM(state districts) === state` for all 85 columns, and sets `senapati_reconciled: true` + `data_note` on affected records and `meta.json`.
+- **Zero-Denominator & Missing-Value Safety Invariant:**
+  - Derived ratios (`sex_ratio`, `child_sex_ratio_0_6`, `effective_literacy_rate_pct`, `male_literacy_rate_pct`, `female_literacy_rate_pct`, `worker_participation_rate_pct`) are strictly `null` whenever their denominator is `0` (such as `rural` stratum of the 9 `100_percent_urban` districts and `urban` stratum of the 3 `100_percent_rural` districts) — never coerced to `0`.
+  - Duplicate district names across states (`Aurangabad`, `Hamirpur`, `Bilaspur`, `Pratapgarh`, `Balrampur`, `Bijapur`, etc.) receive globally unique slugs (`<district>-<state-slug>`) while preserving `district_code` (`"001"`..`"640"`) as the canonical primary identifier.
+- **Canonical Data Contract (`data/census/*.json`):**
+  - Six normalized JSON files: `india.json` (1 national record), `states.json` (35 State/UT records), `districts.json` (640 District records), `indicators.json` (91 indicator metadata entries: 85 raw + 6 derived), `sources.json` (37 `.xls` file manifests with GODL catalog URLs & SHA-256 digests), and `meta.json` (national summary, scope limits, GODL attribution, counts).
+- **Storage Choice (Committed Normalized JSON + In-Memory `Map` Indexes):**
+  - Chosen over SQLite (`better-sqlite3`) and external Postgres: ~3.2 MB static 2011 dataset loads in `<20 ms`, requires zero external DB or native ABI compilation on Vercel Serverless (`bom1`), and guarantees deterministic immutable responses.
+- **API Endpoints (`/v1`):**
+  - `GET /`, `GET /health`
+  - `GET /v1/districts` (`?q=`, `?state=`, `?tru=`, `?urbanization=`, `?min_pop=`, `?max_pop=`, `?min_literacy=`, `?sort_by=`, `?order=`, `?limit=`, `?offset=`)
+  - `GET /v1/districts/:code`
+  - `GET /v1/states` (`?q=`, `?tru=`, `?sort_by=`, `?order=`)
+  - `GET /v1/states/:code`
+  - `GET /v1/states/:code/districts`
+  - `GET /v1/indicators` (`?kind=`, `?group=`, `?q=`)
+  - `GET /v1/sources` (`?state_code=`, `?catalog_id=`)
+  - `GET /v1/meta`
+- **Visual Identity (Demographic Cartography & Statistical Atlas):**
+  - Differentiated from all 11 existing portals: survey-linen canvas (`#F4F6F8`), crisp plate white (`#FFFFFF`), recessed legend band (`#E8EEF3`), survey charcoal ink (`#111827`), Prussian Cartographic Cobalt primary (`#1B3B6F`), Cartographic Copper-Terracotta secondary (`#B44B1E`), Survey Verdigris (`#0F6B66`), hairline grid borders (`#D1DBE5`).
+  - Typography: `Spectral` (headings), `Manrope` (body), `JetBrains Mono` (`tabular-nums` numbers, Census codes, SHA-256 hashes, JSON). Light-mode only, zero eyebrow labels, zero centered hero stack, zero emoji icons, max 120ms CSS transitions disabled under `prefers-reduced-motion`.
