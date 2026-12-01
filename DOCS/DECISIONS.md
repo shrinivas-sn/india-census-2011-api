@@ -59,3 +59,10 @@ Decisions for `india-census-2011-api`. Written before the code that follows them
   - Headless Chromium Playwright (`1280x800` desktop & `390x844` mobile) across all 8 routes + 404: `0px` horizontal overflow everywhere, `0` console/page/HTTP errors, interactive flows verified on `/` (Senapati search + `100_percent_urban` Rural `N/A (0 Rural pop)` pill), `/playground` (`New Delhi 094` JSON), `/guides` navigation, and `/status` (`Operational`, `37` source rows).
 - **Pending (Stage 5+):** Live deployment (Vercel), post-deploy `run-checks.js --stage production` + `prod-site-auditor`, `firecrawl-monitor`, and `public-apis` PR submission (stopped at `prod-audit-passed` per `api-idea-scout` §5).
 
+## 2026-12-01 — Live Deployment & `public-apis` Submission (Stage 5)
+
+- **GitHub & CI:** Created public repo `https://github.com/shrinivas-sn/india-census-2011-api`, pushed `main`, verified GitHub Actions `ci.yml` (`46629931405`) **PASS**.
+- **Vercel Production (`bom1`):** Deployed via `vercel --prod --yes` (`dpl_2gyvB8ByFBjZ2Qz3yasvFduyn5H3`) to `https://india-census-2011-api.vercel.app`.
+- **Live Verification:** `run-checks.js --stage production` **13/14 PASS** (only `gsc-file` deferred awaiting owner Search Console token post-PR merge), `verify-seo.mjs --live https://india-census-2011-api.vercel.app` (`8` pages, `0 errors, 0 warnings`), and live `prod-site-auditor` HTTP probes (`200`, `CORS *`, `nosniff`, `Cache-Control: no-store` on `/health`, `400`/`404` envelopes, real `404` on unknown portal paths) **PASS**.
+- **`public-apis` Submission:** `run-checks.js --stage pre-pr --target public-apis/public-apis` **8/8 PASS**; opened PR [#9712](https://github.com/public-apis/public-apis/pull/9712) (`shrinivas-sn:add-india-census-2011-api` -> `public-apis:master`).
+

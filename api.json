@@ -4,7 +4,7 @@
   "name": "India Census 2011 Demographics API",
   "one_liner": "Free, keyless REST API for India Census 2011 Primary Census Abstract (PCA) demographics across 35 States/UTs and 640 Districts (Total, Rural, Urban)",
   "category": "Government",
-  "repo": null,
+  "repo": "https://github.com/shrinivas-sn/india-census-2011-api",
   "source": {
     "name": "Office of the Registrar General & Census Commissioner, India (ORGI) via data.gov.in",
     "url": "https://www.data.gov.in/catalog/primary-census-abstract-2011-india-and-states-0",
@@ -22,12 +22,27 @@
     "storage": "committed-json"
   },
   "deploy": {
-    "portal_url": null,
-    "api_base_url": null,
+    "portal_url": "https://india-census-2011-api.vercel.app",
+    "api_base_url": "https://india-census-2011-api.vercel.app",
     "health_path": "/health",
     "warmup_path": "/v1/meta"
   },
-  "routes": [],
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/v1/districts?state=27&limit=5", "base": "api", "kind": "api" },
+    { "path": "/v1/districts/521", "base": "api", "kind": "api" },
+    { "path": "/v1/states", "base": "api", "kind": "api" },
+    { "path": "/v1/states/27", "base": "api", "kind": "api" },
+    { "path": "/v1/states/27/districts?limit=5", "base": "api", "kind": "api" },
+    { "path": "/v1/indicators?kind=derived", "base": "api", "kind": "api" },
+    { "path": "/v1/sources?catalog_id=166243", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
   "submission": {
     "terms": [
       "india census 2011",
@@ -35,6 +50,20 @@
       "india demographics api",
       "india district population literacy"
     ],
-    "targets": []
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": 9712,
+        "row": {
+          "title": "India Census 2011 Demographics",
+          "url": "https://india-census-2011-api.vercel.app/docs",
+          "description": "India 2011 Census Primary Census Abstract across 35 States/UTs and 640 Districts",
+          "category": "Government",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
   }
 }
