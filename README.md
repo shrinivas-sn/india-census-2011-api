@@ -37,3 +37,9 @@ npm run build
 npm --prefix frontend run test:build
 npm --prefix frontend run verify:seo
 ```
+
+## Licence
+
+Code: MIT (see LICENSE). Data: Government Open Data License - India (GODL, data.gov.in/government-open-data-license-india): worldwide, royalty-free reuse and derivative services with dataset URI attribution
+
+Attribution: Source: Office of the Registrar General & Census Commissioner, India (ORGI), Ministry of Home Affairs, Government of India, published via Open Government Data Platform India (data.gov.in catalogs 90296, 95694, 166243) under the Government Open Data License - India (GODL).
