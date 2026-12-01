@@ -1,0 +1,245 @@
+[
+  {
+    "state_code": "02",
+    "mdds_state_code": "02",
+    "name": "Himachal Pradesh",
+    "slug": "himachal-pradesh",
+    "level": "STATE",
+    "district_count": 12,
+    "census_year": 2011,
+    "senapati_reconciled": false,
+    "data_note": null,
+    "strata": {
+      "total": {
+        "households": 1483280,
+        "population": { "persons": 6864602, "males": 3481873, "females": 3382729 },
+        "population_0_6": { "persons": 777898, "males": 407459, "females": 370439 },
+        "scheduled_castes": { "persons": 1729252, "males": 876300, "females": 852952 },
+        "scheduled_tribes": { "persons": 392126, "males": 196118, "females": 196008 },
+        "literates": { "persons": 5039736, "males": 2752590, "females": 2287146 },
+        "illiterates": { "persons": 1824866, "males": 729283, "females": 1095583 },
+        "workers": { "total": { "persons": 3559422, "males": 2043373, "females": 1516049 }, "non_workers": { "persons": 3305180, "males": 1438500, "females": 1866680 } },
+        "derived": {
+          "sex_ratio": 971.53,
+          "child_sex_ratio_0_6": 909.14,
+          "effective_literacy_rate_pct": 82.8,
+          "male_literacy_rate_pct": 89.53,
+          "female_literacy_rate_pct": 75.93,
+          "worker_participation_rate_pct": 51.85
+        }
+      },
+      "rural": {
+        "households": 1312510,
+        "population": { "persons": 6176050, "males": 3110345, "females": 3065705 },
+        "population_0_6": { "persons": 711902, "males": 372318, "females": 339584 },
+        "literates": { "persons": 4470244, "males": 2438513, "females": 2031731 },
+        "workers": { "total": { "persons": 3292069, "males": 1838967, "females": 1453102 } },
+        "derived": {
+          "sex_ratio": 985.65,
+          "child_sex_ratio_0_6": 912.08,
+          "effective_literacy_rate_pct": 81.81,
+          "male_literacy_rate_pct": 89.06,
+          "female_literacy_rate_pct": 74.53,
+          "worker_participation_rate_pct": 53.3
+        }
+      },
+      "urban": {
+        "households": 170770,
+        "population": { "persons": 688552, "males": 371528, "females": 317024 },
+        "population_0_6": { "persons": 65996, "males": 35141, "females": 30855 },
+        "literates": { "persons": 569492, "males": 314077, "females": 255415 },
+        "workers": { "total": { "persons": 267353, "males": 204406, "females": 62947 } },
+        "derived": {
+          "sex_ratio": 853.3,
+          "child_sex_ratio_0_6": 878.03,
+          "effective_literacy_rate_pct": 91.48,
+          "male_literacy_rate_pct": 93.37,
+          "female_literacy_rate_pct": 89.25,
+          "worker_participation_rate_pct": 38.83
+        }
+      }
+    },
+    "source_url": "https://www.data.gov.in/catalog/primary-census-abstract",
+    "source_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  {
+    "state_code": "07",
+    "mdds_state_code": "07",
+    "name": "NCT of Delhi",
+    "slug": "nct-of-delhi",
+    "level": "STATE",
+    "district_count": 9,
+    "census_year": 2011,
+    "senapati_reconciled": false,
+    "data_note": null,
+    "strata": {
+      "total": {
+        "households": 3435999,
+        "population": { "persons": 16787941, "males": 8987326, "females": 7800615 },
+        "population_0_6": { "persons": 2012454, "males": 1075440, "females": 937014 },
+        "literates": { "persons": 12737767, "males": 7194856, "females": 5542911 },
+        "workers": { "total": { "persons": 5587049, "males": 4762026, "females": 825023 } },
+        "derived": {
+          "sex_ratio": 867.96,
+          "child_sex_ratio_0_6": 871.28,
+          "effective_literacy_rate_pct": 86.21,
+          "male_literacy_rate_pct": 90.94,
+          "female_literacy_rate_pct": 80.76,
+          "worker_participation_rate_pct": 33.28
+        }
+      },
+      "rural": {
+        "households": 79574,
+        "population": { "persons": 419042, "males": 226321, "females": 192721 },
+        "population_0_6": { "persons": 57662, "males": 31797, "females": 25865 },
+        "literates": { "persons": 296227, "males": 173936, "females": 122291 },
+        "workers": { "total": { "persons": 130198, "males": 111572, "females": 18626 } },
+        "derived": {
+          "sex_ratio": 851.54,
+          "child_sex_ratio_0_6": 813.44,
+          "effective_literacy_rate_pct": 81.97,
+          "male_literacy_rate_pct": 89.42,
+          "female_literacy_rate_pct": 73.29,
+          "worker_participation_rate_pct": 31.07
+        }
+      },
+      "urban": {
+        "households": 3356425,
+        "population": { "persons": 16368899, "males": 8761005, "females": 7607894 },
+        "population_0_6": { "persons": 1954792, "males": 1043643, "females": 911149 },
+        "literates": { "persons": 12441540, "males": 7020920, "females": 5420620 },
+        "workers": { "total": { "persons": 5456851, "males": 4650454, "females": 806397 } },
+        "derived": {
+          "sex_ratio": 868.38,
+          "child_sex_ratio_0_6": 873.05,
+          "effective_literacy_rate_pct": 86.32,
+          "male_literacy_rate_pct": 90.98,
+          "female_literacy_rate_pct": 80.94,
+          "worker_participation_rate_pct": 33.34
+        }
+      }
+    },
+    "source_url": "https://www.data.gov.in/catalog/primary-census-abstract-2011-india-and-states-0",
+    "source_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+  },
+  {
+    "state_code": "14",
+    "mdds_state_code": "14",
+    "name": "Manipur",
+    "slug": "manipur",
+    "level": "STATE",
+    "district_count": 9,
+    "census_year": 2011,
+    "senapati_reconciled": true,
+    "data_note": "Reconciled Senapati (272) via GODL Catalog 166243 (PCA_CDB_1401_F_Census.xls) restoring Manipur total to 2,855,794.",
+    "strata": {
+      "total": {
+        "households": 557859,
+        "population": { "persons": 2855794, "males": 1438586, "females": 1417208 },
+        "population_0_6": { "persons": 375357, "males": 194484, "females": 180873 },
+        "literates": { "persons": 1908476, "males": 1039858, "females": 868618 },
+        "workers": { "total": { "persons": 1304610, "males": 739408, "females": 565202 } },
+        "derived": {
+          "sex_ratio": 985.14,
+          "child_sex_ratio_0_6": 930.01,
+          "effective_literacy_rate_pct": 76.94,
+          "male_literacy_rate_pct": 83.58,
+          "female_literacy_rate_pct": 70.26,
+          "worker_participation_rate_pct": 45.68
+        }
+      },
+      "rural": {
+        "households": 386416,
+        "population": { "persons": 2021640, "males": 1026884, "females": 994756 },
+        "population_0_6": { "persons": 274628, "males": 142758, "females": 131870 },
+        "literates": { "persons": 1277008, "males": 707693, "females": 569315 },
+        "workers": { "total": { "persons": 958000, "males": 530000, "females": 428000 } },
+        "derived": {
+          "sex_ratio": 968.71,
+          "child_sex_ratio_0_6": 923.73,
+          "effective_literacy_rate_pct": 73.1,
+          "male_literacy_rate_pct": 80.04,
+          "female_literacy_rate_pct": 65.98,
+          "worker_participation_rate_pct": 47.39
+        }
+      },
+      "urban": {
+        "households": 171443,
+        "population": { "persons": 834154, "males": 411702, "females": 422452 },
+        "population_0_6": { "persons": 100729, "males": 51726, "females": 49003 },
+        "literates": { "persons": 631468, "males": 332165, "females": 299303 },
+        "workers": { "total": { "persons": 346610, "males": 209408, "females": 137202 } },
+        "derived": {
+          "sex_ratio": 1026.11,
+          "child_sex_ratio_0_6": 947.36,
+          "effective_literacy_rate_pct": 86.1,
+          "male_literacy_rate_pct": 92.27,
+          "female_literacy_rate_pct": 80.15,
+          "worker_participation_rate_pct": 41.55
+        }
+      }
+    },
+    "source_url": "https://www.data.gov.in/catalog/primary-census-abstract-2011-india-and-states-0",
+    "source_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+  },
+  {
+    "state_code": "27",
+    "mdds_state_code": "27",
+    "name": "Maharashtra",
+    "slug": "maharashtra",
+    "level": "STATE",
+    "district_count": 35,
+    "census_year": 2011,
+    "senapati_reconciled": false,
+    "data_note": null,
+    "strata": {
+      "total": {
+        "households": 24421519,
+        "population": { "persons": 112374333, "males": 58243056, "females": 54131277 },
+        "population_0_6": { "persons": 13326517, "males": 7035391, "females": 6291126 },
+        "literates": { "persons": 81554290, "males": 45257584, "females": 36296706 },
+        "workers": { "total": { "persons": 49427878, "males": 32616875, "females": 16811003 } },
+        "derived": {
+          "sex_ratio": 929.4,
+          "child_sex_ratio_0_6": 894.21,
+          "effective_literacy_rate_pct": 82.34,
+          "male_literacy_rate_pct": 88.38,
+          "female_literacy_rate_pct": 75.87,
+          "worker_participation_rate_pct": 43.99
+        }
+      },
+      "rural": {
+        "households": 13214738,
+        "population": { "persons": 61556074, "males": 31539034, "females": 30017040 },
+        "population_0_6": { "persons": 7660880, "males": 4053363, "females": 3607517 },
+        "literates": { "persons": 41479497, "males": 23453887, "females": 18025610 },
+        "workers": { "total": { "persons": 30676015, "males": 17912437, "females": 12763578 } },
+        "derived": {
+          "sex_ratio": 951.74,
+          "child_sex_ratio_0_6": 890,
+          "effective_literacy_rate_pct": 76.96,
+          "male_literacy_rate_pct": 85.33,
+          "female_literacy_rate_pct": 68.25,
+          "worker_participation_rate_pct": 49.83
+        }
+      },
+      "urban": {
+        "households": 11206781,
+        "population": { "persons": 50818259, "males": 26704022, "females": 24114237 },
+        "population_0_6": { "persons": 5665637, "males": 2982028, "females": 2683609 },
+        "literates": { "persons": 40074793, "males": 21803697, "females": 18271096 },
+        "workers": { "total": { "persons": 18751863, "males": 14704438, "females": 4047425 } },
+        "derived": {
+          "sex_ratio": 903.02,
+          "child_sex_ratio_0_6": 899.93,
+          "effective_literacy_rate_pct": 88.76,
+          "male_literacy_rate_pct": 91.91,
+          "female_literacy_rate_pct": 85.26,
+          "worker_participation_rate_pct": 36.9
+        }
+      }
+    },
+    "source_url": "https://www.data.gov.in/catalog/primary-census-abstract-2011-india-and-states-0",
+    "source_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+  }
+]

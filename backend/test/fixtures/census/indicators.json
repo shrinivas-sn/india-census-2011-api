@@ -1,0 +1,57 @@
+[
+  {
+    "id": "households",
+    "path": "households",
+    "group": "population",
+    "label": "Total Households",
+    "pca_column_names": ["No_HH"],
+    "unit": "households",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "never_null"
+  },
+  {
+    "id": "population_persons",
+    "path": "population.persons",
+    "group": "population",
+    "label": "Total Population (Persons)",
+    "pca_column_names": ["TOT_P"],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "never_null"
+  },
+  {
+    "id": "literates_persons",
+    "path": "literates.persons",
+    "group": "literacy",
+    "label": "Literate Population (Persons)",
+    "pca_column_names": ["P_LIT"],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "never_null"
+  },
+  {
+    "id": "sex_ratio",
+    "path": "derived.sex_ratio",
+    "group": "derived",
+    "label": "Sex Ratio (Females per 1,000 Males)",
+    "pca_column_names": ["TOT_F", "TOT_M"],
+    "unit": "females_per_1000_males",
+    "kind": "derived",
+    "formula": "round((population.females / population.males) * 1000, 2)",
+    "null_rule": "null when population.males === 0"
+  },
+  {
+    "id": "effective_literacy_rate_pct",
+    "path": "derived.effective_literacy_rate_pct",
+    "group": "derived",
+    "label": "Effective Literacy Rate (Age 7+)",
+    "pca_column_names": ["P_LIT", "TOT_P", "P_06"],
+    "unit": "percent",
+    "kind": "derived",
+    "formula": "round((literates.persons / (population.persons - population_0_6.persons)) * 100, 2)",
+    "null_rule": "null when population.persons - population_0_6.persons === 0"
+  }
+]

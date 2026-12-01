@@ -1,0 +1,62 @@
+[
+  {
+    "id": "PCA0000_2011_MDDS",
+    "catalog_id": "90296",
+    "catalog_url": "https://www.data.gov.in/catalog/primary-census-abstract-2011-india-and-states-0",
+    "title": "Primary Census Abstract 2011 - India",
+    "state_code": "00",
+    "download_url": "https://www.data.gov.in/sites/default/files/PCA0000_2011_MDDS.xls",
+    "license_name": "Government Open Data License - India (GODL)",
+    "license_url": "https://www.data.gov.in/government-open-data-license-india",
+    "gazette_pdf_url": "https://www.data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "bytes": 100000,
+    "row_count": 3,
+    "fetched_at": "2026-12-01T10:00:00Z"
+  },
+  {
+    "id": "PCA0200_2011_MDDS",
+    "catalog_id": "95694",
+    "catalog_url": "https://www.data.gov.in/catalog/primary-census-abstract",
+    "title": "Primary Census Abstract 2011 - Himachal Pradesh",
+    "state_code": "02",
+    "download_url": "https://www.data.gov.in/sites/default/files/PCA0200_2011_MDDS.xls",
+    "license_name": "Government Open Data License - India (GODL)",
+    "license_url": "https://www.data.gov.in/government-open-data-license-india",
+    "gazette_pdf_url": "https://www.data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "bytes": 200000,
+    "row_count": 39,
+    "fetched_at": "2026-12-01T10:00:00Z"
+  },
+  {
+    "id": "PCA_CDB_1401_F_Census",
+    "catalog_id": "166243",
+    "catalog_url": "https://www.data.gov.in/catalog/villagetown-wise-primary-census-abstract-2011-manipur",
+    "title": "Primary Census Abstract 2011 - Manipur Senapati CD Blocks",
+    "state_code": "14",
+    "download_url": "https://www.data.gov.in/sites/default/files/PCA_CDB_1401_F_Census.xls",
+    "license_name": "Government Open Data License - India (GODL)",
+    "license_url": "https://www.data.gov.in/government-open-data-license-india",
+    "gazette_pdf_url": "https://www.data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "bytes": 300000,
+    "row_count": 500,
+    "fetched_at": "2026-12-01T10:00:00Z"
+  },
+  {
+    "id": "PCA2700_2011_MDDS",
+    "catalog_id": "90296",
+    "catalog_url": "https://www.data.gov.in/catalog/primary-census-abstract-2011-india-and-states-0",
+    "title": "Primary Census Abstract 2011 - Maharashtra",
+    "state_code": "27",
+    "download_url": "https://www.data.gov.in/sites/default/files/PCA2700_2011_MDDS.xls",
+    "license_name": "Government Open Data License - India (GODL)",
+    "license_url": "https://www.data.gov.in/government-open-data-license-india",
+    "gazette_pdf_url": "https://www.data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "bytes": 400000,
+    "row_count": 108,
+    "fetched_at": "2026-12-01T10:00:00Z"
+  }
+]

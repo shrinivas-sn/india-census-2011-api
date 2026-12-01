@@ -1,0 +1,43 @@
+{
+  "dataset": "india-census-2011-pca",
+  "census_year": 2011,
+  "scope": "National (1), States/UTs (35), and Districts (640) across Total, Rural, and Urban strata from Census of India 2011 Primary Census Abstract (PCA).",
+  "not_provided": [
+    "Sub-district (Tehsil/Taluk/CD Block), town, ward, or 600,000+ village-level PCA records (v1 is scoped to National, State/UT, and District totals)",
+    "Post-2011 administrative reorganizations (e.g. Telangana 2014, Ladakh 2019, or newly carved districts after 2011 Census)",
+    "Non-PCA Census tables (B-series migration, C-series religion/mother tongue/age single-year, H-series houselisting amenities)"
+  ],
+  "authority": "Office of the Registrar General & Census Commissioner, India (ORGI) via data.gov.in",
+  "license": {
+    "short_name": "GODL-India",
+    "name": "Government Open Data License - India (GODL)",
+    "url": "https://www.data.gov.in/government-open-data-license-india",
+    "gazette_pdf_url": "https://www.data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+  },
+  "attribution": "Office of the Registrar General & Census Commissioner, India (ORGI) via data.gov.in under Government Open Data License - India (GODL, https://www.data.gov.in/government-open-data-license-india)",
+  "senapati_reconciliation": {
+    "reconciled": true,
+    "state_code": "14",
+    "district_code": "272",
+    "initial_2013_population": 193744,
+    "reconciled_population": 479148,
+    "delta": 285404,
+    "source_catalog_id": "166243",
+    "source_file": "PCA_CDB_1401_F_Census.xls"
+  },
+  "counts": {
+    "india": 1,
+    "states": 4,
+    "districts": 5,
+    "indicators": 5,
+    "sources": 4
+  },
+  "national_totals": {
+    "population": 1210854977,
+    "rural_population": 833748852,
+    "urban_population": 377106125,
+    "sex_ratio": 943,
+    "effective_literacy_rate_pct": 72.98
+  },
+  "fetched_at": "2026-12-01T10:00:00Z"
+}

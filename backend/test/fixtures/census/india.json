@@ -1,0 +1,153 @@
+{
+  "code": "00",
+  "name": "India",
+  "level": "INDIA",
+  "census_year": 2011,
+  "senapati_reconciled": true,
+  "data_note": "Includes Senapati (14/272) reconciliation from GODL Catalog 166243 (PCA_CDB_1401_F_Census.xls) restoring India total to 1,210,854,977.",
+  "strata": {
+    "total": {
+      "households": 249501663,
+      "population": { "persons": 1210854977, "males": 623270258, "females": 587584719 },
+      "population_0_6": { "persons": 164515253, "males": 85752254, "females": 78762999 },
+      "scheduled_castes": { "persons": 201378372, "males": 103535314, "females": 97843058 },
+      "scheduled_tribes": { "persons": 104545716, "males": 52547215, "females": 51998501 },
+      "literates": { "persons": 763638812, "males": 434763622, "females": 328875190 },
+      "illiterates": { "persons": 447216165, "males": 188506636, "females": 258709529 },
+      "workers": {
+        "total": { "persons": 481888868, "males": 331939875, "females": 149948993 },
+        "main": {
+          "total": { "persons": 362565571, "males": 273209976, "females": 89355595 },
+          "cultivators": { "persons": 95836877, "males": 73096126, "females": 22740751 },
+          "agricultural_labourers": { "persons": 86192607, "males": 55415080, "females": 30777527 },
+          "household_industry": { "persons": 12333899, "males": 7479527, "females": 4854372 },
+          "other": { "persons": 168202188, "males": 137219243, "females": 30982945 }
+        },
+        "marginal": {
+          "total": { "persons": 119323297, "males": 58729899, "females": 60593398 },
+          "cultivators": { "persons": 22971903, "males": 9666222, "females": 13305681 },
+          "agricultural_labourers": { "persons": 58141083, "males": 27301504, "females": 30839579 },
+          "household_industry": { "persons": 5997727, "males": 2306072, "females": 3691655 },
+          "other": { "persons": 32212584, "males": 19456101, "females": 12756483 },
+          "worked_3_to_6_months": {
+            "cultivators": { "persons": 18480500, "males": 7903300, "females": 10577200 },
+            "agricultural_labourers": { "persons": 47000000, "males": 22500000, "females": 24500000 },
+            "household_industry": { "persons": 4800000, "males": 1850000, "females": 2950000 },
+            "other": { "persons": 26500000, "males": 16100000, "females": 10400000 }
+          },
+          "worked_0_to_3_months": {
+            "cultivators": { "persons": 4491403, "males": 1762922, "females": 2728481 },
+            "agricultural_labourers": { "persons": 11141083, "males": 4801504, "females": 6339579 },
+            "household_industry": { "persons": 1197727, "males": 456072, "females": 741655 },
+            "other": { "persons": 5712584, "males": 3356101, "females": 2356483 }
+          }
+        },
+        "non_workers": { "persons": 728966109, "males": 291330383, "females": 437635726 }
+      },
+      "derived": {
+        "sex_ratio": 943,
+        "child_sex_ratio_0_6": 918.49,
+        "effective_literacy_rate_pct": 72.98,
+        "male_literacy_rate_pct": 80.88,
+        "female_literacy_rate_pct": 64.63,
+        "worker_participation_rate_pct": 39.8
+      }
+    },
+    "rural": {
+      "households": 168612897,
+      "population": { "persons": 833748852, "males": 427781058, "females": 405967794 },
+      "population_0_6": { "persons": 121322865, "males": 63084449, "females": 58238416 },
+      "scheduled_castes": { "persons": 153850848, "males": 79118287, "females": 74732561 },
+      "scheduled_tribes": { "persons": 94083844, "males": 47263733, "females": 46820111 },
+      "literates": { "persons": 482793835, "males": 281361374, "females": 201432461 },
+      "illiterates": { "persons": 350955017, "males": 146419684, "females": 204535333 },
+      "workers": {
+        "total": { "persons": 348743092, "males": 226837013, "females": 121906079 },
+        "main": {
+          "total": { "persons": 245868421, "males": 178095330, "females": 67773091 },
+          "cultivators": { "persons": 92561456, "males": 70336388, "females": 22225068 },
+          "agricultural_labourers": { "persons": 81542921, "males": 52124221, "females": 29418700 },
+          "household_industry": { "persons": 7760454, "males": 4454528, "females": 3305926 },
+          "other": { "persons": 64003590, "males": 51180193, "females": 12823397 }
+        },
+        "marginal": {
+          "total": { "persons": 102874671, "males": 48741683, "females": 54132988 },
+          "cultivators": { "persons": 22519087, "males": 9389885, "females": 13129202 },
+          "agricultural_labourers": { "persons": 55600000, "males": 26000000, "females": 29600000 },
+          "household_industry": { "persons": 4700000, "males": 1750000, "females": 2950000 },
+          "other": { "persons": 20055584, "males": 11601798, "females": 8453786 },
+          "worked_3_to_6_months": {
+            "cultivators": { "persons": 18100000, "males": 7700000, "females": 10400000 },
+            "agricultural_labourers": { "persons": 45000000, "males": 21500000, "females": 23500000 },
+            "household_industry": { "persons": 3800000, "males": 1400000, "females": 2400000 },
+            "other": { "persons": 16500000, "males": 9600000, "females": 6900000 }
+          },
+          "worked_0_to_3_months": {
+            "cultivators": { "persons": 4419087, "males": 1689885, "females": 2729202 },
+            "agricultural_labourers": { "persons": 10600000, "males": 4500000, "females": 6100000 },
+            "household_industry": { "persons": 900000, "males": 350000, "females": 550000 },
+            "other": { "persons": 3555584, "males": 2001798, "females": 1553786 }
+          }
+        },
+        "non_workers": { "persons": 485005760, "males": 200944045, "females": 284061715 }
+      },
+      "derived": {
+        "sex_ratio": 949,
+        "child_sex_ratio_0_6": 923.18,
+        "effective_literacy_rate_pct": 67.77,
+        "male_literacy_rate_pct": 77.15,
+        "female_literacy_rate_pct": 57.93,
+        "worker_participation_rate_pct": 41.83
+      }
+    },
+    "urban": {
+      "households": 80888766,
+      "population": { "persons": 377106125, "males": 195489200, "females": 181616925 },
+      "population_0_6": { "persons": 43192388, "males": 22667805, "females": 20524583 },
+      "scheduled_castes": { "persons": 47527524, "males": 24417027, "females": 23110497 },
+      "scheduled_tribes": { "persons": 10461872, "males": 5283482, "females": 5178390 },
+      "literates": { "persons": 280844977, "males": 153402248, "females": 127442729 },
+      "illiterates": { "persons": 96261148, "males": 42086952, "females": 54174196 },
+      "workers": {
+        "total": { "persons": 133145776, "males": 105102862, "females": 28042914 },
+        "main": {
+          "total": { "persons": 116697150, "males": 95114646, "females": 21582504 },
+          "cultivators": { "persons": 3275421, "males": 2759738, "females": 515683 },
+          "agricultural_labourers": { "persons": 4649686, "males": 3290859, "females": 1358827 },
+          "household_industry": { "persons": 4573445, "males": 3024999, "females": 1548446 },
+          "other": { "persons": 104198598, "males": 86039050, "females": 18159548 }
+        },
+        "marginal": {
+          "total": { "persons": 16448626, "males": 9988216, "females": 6460410 },
+          "cultivators": { "persons": 452816, "males": 276337, "females": 176479 },
+          "agricultural_labourers": { "persons": 2541083, "males": 1301504, "females": 1239579 },
+          "household_industry": { "persons": 1297727, "males": 556072, "females": 741655 },
+          "other": { "persons": 12157000, "males": 7854303, "females": 4302697 },
+          "worked_3_to_6_months": {
+            "cultivators": { "persons": 380500, "males": 203300, "females": 177200 },
+            "agricultural_labourers": { "persons": 2000000, "males": 1000000, "females": 1000000 },
+            "household_industry": { "persons": 1000000, "males": 450000, "females": 550000 },
+            "other": { "persons": 10000000, "males": 6500000, "females": 3500000 }
+          },
+          "worked_0_to_3_months": {
+            "cultivators": { "persons": 72316, "males": 73037, "females": -721 },
+            "agricultural_labourers": { "persons": 541083, "males": 301504, "females": 239579 },
+            "household_industry": { "persons": 297727, "males": 106072, "females": 191655 },
+            "other": { "persons": 2157000, "males": 1354303, "females": 802697 }
+          }
+        },
+        "non_workers": { "persons": 243960349, "males": 90386338, "females": 153574011 }
+      },
+      "derived": {
+        "sex_ratio": 929.04,
+        "child_sex_ratio_0_6": 905.45,
+        "effective_literacy_rate_pct": 84.11,
+        "male_literacy_rate_pct": 88.76,
+        "female_literacy_rate_pct": 79.11,
+        "worker_participation_rate_pct": 35.31
+      }
+    }
+  },
+  "source_url": "https://www.data.gov.in/catalog/primary-census-abstract-2011-india-and-states-0",
+  "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+}
