@@ -39,7 +39,6 @@ function findPython() {
     path.join(rootDir, 'ingest', '.venv', 'bin', 'python'),
     path.join(rootDir, '.venv', 'Scripts', 'python.exe'),
     path.join(rootDir, '.venv', 'bin', 'python'),
-    'C:\\Users\\Dell\\.gemini\\antigravity-cli\\brain\\6a964d30-f182-4f46-8e62-2ee8ece15eab\\scratch\\.venv\\Scripts\\python.exe',
     'python',
     'python3',
   ];
