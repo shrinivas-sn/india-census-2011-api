@@ -1,0 +1,40 @@
+{
+  "manifest_version": 1,
+  "slug": "india-census-2011",
+  "name": "India Census 2011 Demographics API",
+  "one_liner": "Free, keyless REST API for India Census 2011 Primary Census Abstract (PCA) demographics across 35 States/UTs and 640 Districts (Total, Rural, Urban)",
+  "category": "Government",
+  "repo": null,
+  "source": {
+    "name": "Office of the Registrar General & Census Commissioner, India (ORGI) via data.gov.in",
+    "url": "https://www.data.gov.in/catalog/primary-census-abstract-2011-india-and-states-0",
+    "license": "Government Open Data License - India (GODL, data.gov.in/government-open-data-license-india): worldwide, royalty-free reuse and derivative services with dataset URI attribution"
+  },
+  "not_provided": [
+    "Sub-district (Tehsil/Taluk/CD Block), town, ward, or 600,000+ village-level PCA records (v1 is scoped to National, State/UT, and District totals)",
+    "Post-2011 administrative reorganizations (e.g. Telangana 2014, Ladakh 2019, or newly carved districts after 2011 Census)",
+    "Non-PCA Census tables (B-series migration, C-series religion/mother tongue/age single-year, H-series houselisting amenities)"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": null,
+    "api_base_url": null,
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [],
+  "submission": {
+    "terms": [
+      "india census 2011",
+      "primary census abstract",
+      "india demographics api",
+      "india district population literacy"
+    ],
+    "targets": []
+  }
+}
