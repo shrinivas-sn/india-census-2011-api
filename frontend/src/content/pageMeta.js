@@ -1,0 +1,32 @@
+export const PAGE_META = {
+  '/': {
+    title: 'India Census 2011 Demographics API — PCA Atlas',
+    description:
+      'Free, keyless REST API for India Census 2011 Primary Census Abstract demographics across 35 States/UTs and 640 Districts (Total, Rural, Urban).',
+  },
+  '/docs': {
+    title: 'API Docs — India Census 2011 Demographics API',
+    description:
+      'Endpoint reference, query parameters, error envelopes, derived ratio formulas, and GODL-India attribution for the /v1 Census 2011 REST API.',
+  },
+  '/playground': {
+    title: 'API Playground — India Census 2011 API',
+    description:
+      'Run live keyless GET queries against /v1/districts, /v1/states, /v1/indicators, /v1/sources, and /v1/meta directly in your browser.',
+  },
+  '/guides': {
+    title: 'Technical Guides — India Census 2011 API',
+    description:
+      'Engineering guides on Census 2011 effective literacy and sex ratios, zero-denominator null safety, and Manipur Senapati reconciliation.',
+  },
+  '/status': {
+    title: 'Status & Provenance — India Census 2011 API',
+    description:
+      'Live /health probe, GODL-India catalog provenance, SHA-256 source spreadsheet digests, and Census 2011 PCA coverage counts.',
+  },
+};
+
+export const NOT_FOUND_META = {
+  title: 'Page Not Found — India Census 2011 API',
+  description: 'The requested route does not exist on the India Census 2011 Demographics API portal.',
+};
