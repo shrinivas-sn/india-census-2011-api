@@ -43,3 +43,7 @@ Decisions for `india-census-2011-api`. Written before the code that follows them
   - Typography: `Spectral` (headings), `Manrope` (body), `JetBrains Mono` (`tabular-nums` numbers, Census codes, SHA-256 hashes, JSON). Light-mode only, zero eyebrow labels, zero centered hero stack, zero emoji icons, max 120ms CSS transitions disabled under `prefers-reduced-motion`.
 - **Implementation Workflow Choice (Stage 4b/4c):** Executing via a parallel swarm build (`@census-ingest` for `ingest/` + `data/census/`, `@census-backend` for `backend/`, `@census-frontend` for `frontend/`) using TDD (`superpowers:test-driven-development`) with an independent `@census-verifier` running quality gates (`real-data-gate`, `no-ai-slop`, `no-ai-slop-writing`, `security-review`, `prod-bug-auditor`, `portal-routing-config`, `verify:seo`) and live protocol/Playwright browser verification before final `DOCS` sign-off.
 
+## 2026-12-01 — Quality Gates & Verification Audit (Stage 4d & 4e)
+
+- `no-ai-slop` attempt 1: STARTED (fixing `57px` mobile horizontal overflow on `/` caused by missing `min-width: 0` on CSS Grid items `.atlas-left`/`.atlas-right` containing `.table-scroll`)
+
