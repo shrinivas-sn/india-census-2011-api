@@ -1,0 +1,112 @@
+{
+  "dataset": "india-census-2011-pca",
+  "census_year": 2011,
+  "scope": "Covers India national aggregate (1), all 35 States/UTs, and all 640 Districts from the 2011 Census Primary Census Abstract (PCA) across Total, Rural, and Urban strata (2,028 rows, 85 raw indicators + 6 derived ratios). Excludes sub-districts, towns, wards, 600,000+ villages, and post-2011 boundary changes.",
+  "not_provided": [
+    "Sub-district (Tehsil/Taluk/CD Block), town, ward, or 600,000+ village-level PCA records (v1 is scoped to National, State/UT, and District totals)",
+    "Post-2011 administrative reorganizations (e.g. Telangana 2014, Ladakh 2019, or newly carved districts after 2011 Census)",
+    "Non-PCA Census tables (B-series migration, C-series religion/mother tongue/age single-year, H-series houselisting amenities)"
+  ],
+  "authority": "Office of the Registrar General & Census Commissioner, India (ORGI), Ministry of Home Affairs, Government of India",
+  "license": {
+    "name": "Government Open Data License - India (GODL)",
+    "short": "GODL-India",
+    "url": "https://www.data.gov.in/government-open-data-license-india",
+    "gazette_pdf_url": "https://www.data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "catalogs": [
+      {
+        "id": "90296",
+        "url": "https://www.data.gov.in/catalog/primary-census-abstract-2011-india-and-states-0",
+        "title": "Primary Census Abstract 2011 - India and States"
+      },
+      {
+        "id": "95694",
+        "url": "https://www.data.gov.in/catalog/primary-census-abstract",
+        "title": "Primary Census Abstract (Himachal Pradesh 2011)"
+      },
+      {
+        "id": "166243",
+        "url": "https://www.data.gov.in/catalog/villagetown-wise-primary-census-abstract-2011-manipur",
+        "title": "Village/Town-wise Primary Census Abstract, 2011 - MANIPUR"
+      }
+    ]
+  },
+  "attribution": "Source: Office of the Registrar General & Census Commissioner, India (ORGI), Ministry of Home Affairs, Government of India, published via Open Government Data Platform India (data.gov.in catalogs 90296, 95694, 166243) under the Government Open Data License - India (GODL).",
+  "senapati_reconciliation": {
+    "applied": true,
+    "state_code": "14",
+    "district_code": "272",
+    "district_name": "Senapati",
+    "cdb_source_url": "https://censusindia.gov.in/datagov/CDB_PCA_Census/PCA_CDB_1401_F_Census.xls",
+    "cdb_source_sha256": "e70a69f3376f0f0777cea3d754fbbc47e0632dc34de1245bf94d7aa5a7cdd2c9",
+    "mdds_population_persons": {
+      "total": 193744,
+      "rural": 186268,
+      "urban": 7476
+    },
+    "reconciled_population_persons": {
+      "total": 479148,
+      "rural": 471672,
+      "urban": 7476
+    },
+    "delta_population_persons": {
+      "total": 285404,
+      "rural": 285404,
+      "urban": 0
+    },
+    "cd_blocks": [
+      {
+        "cd_block_code": "0001",
+        "name": "Mao Maram",
+        "population_persons": 163380
+      },
+      {
+        "cd_block_code": "0002",
+        "name": "Paomata",
+        "population_persons": 53901
+      },
+      {
+        "cd_block_code": "0003",
+        "name": "Purul",
+        "population_persons": 68123
+      },
+      {
+        "cd_block_code": "0004",
+        "name": "Kangpokpi",
+        "population_persons": 71844
+      },
+      {
+        "cd_block_code": "0005",
+        "name": "Saitu Gamphazol",
+        "population_persons": 58536
+      },
+      {
+        "cd_block_code": "0006",
+        "name": "Saikul",
+        "population_persons": 63364
+      }
+    ]
+  },
+  "counts": {
+    "national": 1,
+    "states": 35,
+    "districts": 640,
+    "indicators": 91,
+    "raw_indicators": 85,
+    "derived_indicators": 6,
+    "sources": 37,
+    "urban_only_districts": 9,
+    "rural_only_districts": 3
+  },
+  "national_totals": {
+    "households": 249501663,
+    "population_persons": 1210854977,
+    "population_males": 623270258,
+    "population_females": 587584719,
+    "rural_population_persons": 833748852,
+    "urban_population_persons": 377106125,
+    "sex_ratio": 942.74,
+    "effective_literacy_rate_pct": 72.98
+  },
+  "fetched_at": "2026-12-01T09:08:24.676Z"
+}

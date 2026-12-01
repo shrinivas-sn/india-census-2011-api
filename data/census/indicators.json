@@ -1,0 +1,1195 @@
+[
+  {
+    "id": "households",
+    "path": "households",
+    "group": "households",
+    "label": "Number of Households",
+    "pca_column_names": [
+      "No_HH",
+      "No of Households"
+    ],
+    "unit": "households",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "population_persons",
+    "path": "population.persons",
+    "group": "population",
+    "label": "Total Population (Persons)",
+    "pca_column_names": [
+      "TOT_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "population_males",
+    "path": "population.males",
+    "group": "population",
+    "label": "Total Population (Males)",
+    "pca_column_names": [
+      "TOT_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "population_females",
+    "path": "population.females",
+    "group": "population",
+    "label": "Total Population (Females)",
+    "pca_column_names": [
+      "TOT_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "population_0_6_persons",
+    "path": "population_0_6.persons",
+    "group": "population",
+    "label": "Population (Age 0-6) (Persons)",
+    "pca_column_names": [
+      "P_06"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "population_0_6_males",
+    "path": "population_0_6.males",
+    "group": "population",
+    "label": "Population (Age 0-6) (Males)",
+    "pca_column_names": [
+      "M_06"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "population_0_6_females",
+    "path": "population_0_6.females",
+    "group": "population",
+    "label": "Population (Age 0-6) (Females)",
+    "pca_column_names": [
+      "F_06"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "scheduled_castes_persons",
+    "path": "scheduled_castes.persons",
+    "group": "social_category",
+    "label": "Scheduled Castes Population (Persons)",
+    "pca_column_names": [
+      "P_SC"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "scheduled_castes_males",
+    "path": "scheduled_castes.males",
+    "group": "social_category",
+    "label": "Scheduled Castes Population (Males)",
+    "pca_column_names": [
+      "M_SC"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "scheduled_castes_females",
+    "path": "scheduled_castes.females",
+    "group": "social_category",
+    "label": "Scheduled Castes Population (Females)",
+    "pca_column_names": [
+      "F_SC"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "scheduled_tribes_persons",
+    "path": "scheduled_tribes.persons",
+    "group": "social_category",
+    "label": "Scheduled Tribes Population (Persons)",
+    "pca_column_names": [
+      "P_ST"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "scheduled_tribes_males",
+    "path": "scheduled_tribes.males",
+    "group": "social_category",
+    "label": "Scheduled Tribes Population (Males)",
+    "pca_column_names": [
+      "M_ST"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "scheduled_tribes_females",
+    "path": "scheduled_tribes.females",
+    "group": "social_category",
+    "label": "Scheduled Tribes Population (Females)",
+    "pca_column_names": [
+      "F_ST"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "literates_persons",
+    "path": "literates.persons",
+    "group": "literacy",
+    "label": "Literates (Persons)",
+    "pca_column_names": [
+      "P_LIT"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "literates_males",
+    "path": "literates.males",
+    "group": "literacy",
+    "label": "Literates (Males)",
+    "pca_column_names": [
+      "M_LIT"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "literates_females",
+    "path": "literates.females",
+    "group": "literacy",
+    "label": "Literates (Females)",
+    "pca_column_names": [
+      "F_LIT"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "illiterates_persons",
+    "path": "illiterates.persons",
+    "group": "literacy",
+    "label": "Illiterates (Persons)",
+    "pca_column_names": [
+      "P_ILL"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "illiterates_males",
+    "path": "illiterates.males",
+    "group": "literacy",
+    "label": "Illiterates (Males)",
+    "pca_column_names": [
+      "M_ILL"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "illiterates_females",
+    "path": "illiterates.females",
+    "group": "literacy",
+    "label": "Illiterates (Females)",
+    "pca_column_names": [
+      "F_ILL"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_total_persons",
+    "path": "workers.total.persons",
+    "group": "workers",
+    "label": "Total Workers (Persons)",
+    "pca_column_names": [
+      "TOT_WORK_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_total_males",
+    "path": "workers.total.males",
+    "group": "workers",
+    "label": "Total Workers (Males)",
+    "pca_column_names": [
+      "TOT_WORK_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_total_females",
+    "path": "workers.total.females",
+    "group": "workers",
+    "label": "Total Workers (Females)",
+    "pca_column_names": [
+      "TOT_WORK_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_total_persons",
+    "path": "workers.main.total.persons",
+    "group": "workers_main",
+    "label": "Main Workers - Total (Persons)",
+    "pca_column_names": [
+      "MAINWORK_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_total_males",
+    "path": "workers.main.total.males",
+    "group": "workers_main",
+    "label": "Main Workers - Total (Males)",
+    "pca_column_names": [
+      "MAINWORK_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_total_females",
+    "path": "workers.main.total.females",
+    "group": "workers_main",
+    "label": "Main Workers - Total (Females)",
+    "pca_column_names": [
+      "MAINWORK_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_cultivators_persons",
+    "path": "workers.main.cultivators.persons",
+    "group": "workers_main",
+    "label": "Main Workers - Cultivators (Persons)",
+    "pca_column_names": [
+      "MAIN_CL_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_cultivators_males",
+    "path": "workers.main.cultivators.males",
+    "group": "workers_main",
+    "label": "Main Workers - Cultivators (Males)",
+    "pca_column_names": [
+      "MAIN_CL_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_cultivators_females",
+    "path": "workers.main.cultivators.females",
+    "group": "workers_main",
+    "label": "Main Workers - Cultivators (Females)",
+    "pca_column_names": [
+      "MAIN_CL_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_agricultural_labourers_persons",
+    "path": "workers.main.agricultural_labourers.persons",
+    "group": "workers_main",
+    "label": "Main Workers - Agricultural Labourers (Persons)",
+    "pca_column_names": [
+      "MAIN_AL_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_agricultural_labourers_males",
+    "path": "workers.main.agricultural_labourers.males",
+    "group": "workers_main",
+    "label": "Main Workers - Agricultural Labourers (Males)",
+    "pca_column_names": [
+      "MAIN_AL_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_agricultural_labourers_females",
+    "path": "workers.main.agricultural_labourers.females",
+    "group": "workers_main",
+    "label": "Main Workers - Agricultural Labourers (Females)",
+    "pca_column_names": [
+      "MAIN_AL_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_household_industry_persons",
+    "path": "workers.main.household_industry.persons",
+    "group": "workers_main",
+    "label": "Main Workers - Household Industry Workers (Persons)",
+    "pca_column_names": [
+      "MAIN_HH_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_household_industry_males",
+    "path": "workers.main.household_industry.males",
+    "group": "workers_main",
+    "label": "Main Workers - Household Industry Workers (Males)",
+    "pca_column_names": [
+      "MAIN_HH_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_household_industry_females",
+    "path": "workers.main.household_industry.females",
+    "group": "workers_main",
+    "label": "Main Workers - Household Industry Workers (Females)",
+    "pca_column_names": [
+      "MAIN_HH_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_other_persons",
+    "path": "workers.main.other.persons",
+    "group": "workers_main",
+    "label": "Main Workers - Other Workers (Persons)",
+    "pca_column_names": [
+      "MAIN_OT_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_other_males",
+    "path": "workers.main.other.males",
+    "group": "workers_main",
+    "label": "Main Workers - Other Workers (Males)",
+    "pca_column_names": [
+      "MAIN_OT_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_main_other_females",
+    "path": "workers.main.other.females",
+    "group": "workers_main",
+    "label": "Main Workers - Other Workers (Females)",
+    "pca_column_names": [
+      "MAIN_OT_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_total_persons",
+    "path": "workers.marginal.total.persons",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Total (Persons)",
+    "pca_column_names": [
+      "MARGWORK_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_total_males",
+    "path": "workers.marginal.total.males",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Total (Males)",
+    "pca_column_names": [
+      "MARGWORK_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_total_females",
+    "path": "workers.marginal.total.females",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Total (Females)",
+    "pca_column_names": [
+      "MARGWORK_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_cultivators_persons",
+    "path": "workers.marginal.cultivators.persons",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Cultivators (Persons)",
+    "pca_column_names": [
+      "MARG_CL_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_cultivators_males",
+    "path": "workers.marginal.cultivators.males",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Cultivators (Males)",
+    "pca_column_names": [
+      "MARG_CL_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_cultivators_females",
+    "path": "workers.marginal.cultivators.females",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Cultivators (Females)",
+    "pca_column_names": [
+      "MARG_CL_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_agricultural_labourers_persons",
+    "path": "workers.marginal.agricultural_labourers.persons",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Agricultural Labourers (Persons)",
+    "pca_column_names": [
+      "MARG_AL_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_agricultural_labourers_males",
+    "path": "workers.marginal.agricultural_labourers.males",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Agricultural Labourers (Males)",
+    "pca_column_names": [
+      "MARG_AL_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_agricultural_labourers_females",
+    "path": "workers.marginal.agricultural_labourers.females",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Agricultural Labourers (Females)",
+    "pca_column_names": [
+      "MARG_AL_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_household_industry_persons",
+    "path": "workers.marginal.household_industry.persons",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Household Industry Workers (Persons)",
+    "pca_column_names": [
+      "MARG_HH_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_household_industry_males",
+    "path": "workers.marginal.household_industry.males",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Household Industry Workers (Males)",
+    "pca_column_names": [
+      "MARG_HH_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_household_industry_females",
+    "path": "workers.marginal.household_industry.females",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Household Industry Workers (Females)",
+    "pca_column_names": [
+      "MARG_HH_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_other_persons",
+    "path": "workers.marginal.other.persons",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Other Workers (Persons)",
+    "pca_column_names": [
+      "MARG_OT_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_other_males",
+    "path": "workers.marginal.other.males",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Other Workers (Males)",
+    "pca_column_names": [
+      "MARG_OT_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_other_females",
+    "path": "workers.marginal.other.females",
+    "group": "workers_marginal",
+    "label": "Marginal Workers - Other Workers (Females)",
+    "pca_column_names": [
+      "MARG_OT_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_total_persons",
+    "path": "workers.marginal.worked_3_to_6_months.total.persons",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Total (Persons)",
+    "pca_column_names": [
+      "MARGWORK_3_6_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_total_males",
+    "path": "workers.marginal.worked_3_to_6_months.total.males",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Total (Males)",
+    "pca_column_names": [
+      "MARGWORK_3_6_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_total_females",
+    "path": "workers.marginal.worked_3_to_6_months.total.females",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Total (Females)",
+    "pca_column_names": [
+      "MARGWORK_3_6_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_cultivators_persons",
+    "path": "workers.marginal.worked_3_to_6_months.cultivators.persons",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Cultivators (Persons)",
+    "pca_column_names": [
+      "MARG_CL_3_6_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_cultivators_males",
+    "path": "workers.marginal.worked_3_to_6_months.cultivators.males",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Cultivators (Males)",
+    "pca_column_names": [
+      "MARG_CL_3_6_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_cultivators_females",
+    "path": "workers.marginal.worked_3_to_6_months.cultivators.females",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Cultivators (Females)",
+    "pca_column_names": [
+      "MARG_CL_3_6_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_agricultural_labourers_persons",
+    "path": "workers.marginal.worked_3_to_6_months.agricultural_labourers.persons",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Agricultural Labourers (Persons)",
+    "pca_column_names": [
+      "MARG_AL_3_6_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_agricultural_labourers_males",
+    "path": "workers.marginal.worked_3_to_6_months.agricultural_labourers.males",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Agricultural Labourers (Males)",
+    "pca_column_names": [
+      "MARG_AL_3_6_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_agricultural_labourers_females",
+    "path": "workers.marginal.worked_3_to_6_months.agricultural_labourers.females",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Agricultural Labourers (Females)",
+    "pca_column_names": [
+      "MARG_AL_3_6_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_household_industry_persons",
+    "path": "workers.marginal.worked_3_to_6_months.household_industry.persons",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Household Industry Workers (Persons)",
+    "pca_column_names": [
+      "MARG_HH_3_6_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_household_industry_males",
+    "path": "workers.marginal.worked_3_to_6_months.household_industry.males",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Household Industry Workers (Males)",
+    "pca_column_names": [
+      "MARG_HH_3_6_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_household_industry_females",
+    "path": "workers.marginal.worked_3_to_6_months.household_industry.females",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Household Industry Workers (Females)",
+    "pca_column_names": [
+      "MARG_HH_3_6_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_other_persons",
+    "path": "workers.marginal.worked_3_to_6_months.other.persons",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Other Workers (Persons)",
+    "pca_column_names": [
+      "MARG_OT_3_6_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_other_males",
+    "path": "workers.marginal.worked_3_to_6_months.other.males",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Other Workers (Males)",
+    "pca_column_names": [
+      "MARG_OT_3_6_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_3_to_6_months_other_females",
+    "path": "workers.marginal.worked_3_to_6_months.other.females",
+    "group": "workers_marginal_3_6",
+    "label": "Marginal Workers (3-6 months) - Other Workers (Females)",
+    "pca_column_names": [
+      "MARG_OT_3_6_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_total_persons",
+    "path": "workers.marginal.worked_0_to_3_months.total.persons",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Total (Persons)",
+    "pca_column_names": [
+      "MARGWORK_0_3_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_total_males",
+    "path": "workers.marginal.worked_0_to_3_months.total.males",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Total (Males)",
+    "pca_column_names": [
+      "MARGWORK_0_3_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_total_females",
+    "path": "workers.marginal.worked_0_to_3_months.total.females",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Total (Females)",
+    "pca_column_names": [
+      "MARGWORK_0_3_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_cultivators_persons",
+    "path": "workers.marginal.worked_0_to_3_months.cultivators.persons",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Cultivators (Persons)",
+    "pca_column_names": [
+      "MARG_CL_0_3_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_cultivators_males",
+    "path": "workers.marginal.worked_0_to_3_months.cultivators.males",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Cultivators (Males)",
+    "pca_column_names": [
+      "MARG_CL_0_3_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_cultivators_females",
+    "path": "workers.marginal.worked_0_to_3_months.cultivators.females",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Cultivators (Females)",
+    "pca_column_names": [
+      "MARG_CL_0_3_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_agricultural_labourers_persons",
+    "path": "workers.marginal.worked_0_to_3_months.agricultural_labourers.persons",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Agricultural Labourers (Persons)",
+    "pca_column_names": [
+      "MARG_AL_0_3_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_agricultural_labourers_males",
+    "path": "workers.marginal.worked_0_to_3_months.agricultural_labourers.males",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Agricultural Labourers (Males)",
+    "pca_column_names": [
+      "MARG_AL_0_3_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_agricultural_labourers_females",
+    "path": "workers.marginal.worked_0_to_3_months.agricultural_labourers.females",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Agricultural Labourers (Females)",
+    "pca_column_names": [
+      "MARG_AL_0_3_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_household_industry_persons",
+    "path": "workers.marginal.worked_0_to_3_months.household_industry.persons",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Household Industry Workers (Persons)",
+    "pca_column_names": [
+      "MARG_HH_0_3_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_household_industry_males",
+    "path": "workers.marginal.worked_0_to_3_months.household_industry.males",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Household Industry Workers (Males)",
+    "pca_column_names": [
+      "MARG_HH_0_3_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_household_industry_females",
+    "path": "workers.marginal.worked_0_to_3_months.household_industry.females",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Household Industry Workers (Females)",
+    "pca_column_names": [
+      "MARG_HH_0_3_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_other_persons",
+    "path": "workers.marginal.worked_0_to_3_months.other.persons",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Other Workers (Persons)",
+    "pca_column_names": [
+      "MARG_OT_0_3_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_other_males",
+    "path": "workers.marginal.worked_0_to_3_months.other.males",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Other Workers (Males)",
+    "pca_column_names": [
+      "MARG_OT_0_3_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_marginal_worked_0_to_3_months_other_females",
+    "path": "workers.marginal.worked_0_to_3_months.other.females",
+    "group": "workers_marginal_0_3",
+    "label": "Marginal Workers (0-3 months) - Other Workers (Females)",
+    "pca_column_names": [
+      "MARG_OT_0_3_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_non_workers_persons",
+    "path": "workers.non_workers.persons",
+    "group": "workers",
+    "label": "Non-Workers (Persons)",
+    "pca_column_names": [
+      "NON_WORK_P"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_non_workers_males",
+    "path": "workers.non_workers.males",
+    "group": "workers",
+    "label": "Non-Workers (Males)",
+    "pca_column_names": [
+      "NON_WORK_M"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "workers_non_workers_females",
+    "path": "workers.non_workers.females",
+    "group": "workers",
+    "label": "Non-Workers (Females)",
+    "pca_column_names": [
+      "NON_WORK_F"
+    ],
+    "unit": "persons",
+    "kind": "raw",
+    "formula": null,
+    "null_rule": "Verbatim Census 2011 integer count; never null in GODL MDDS/CDB source tables."
+  },
+  {
+    "id": "derived_sex_ratio",
+    "path": "derived.sex_ratio",
+    "group": "derived",
+    "label": "Sex Ratio (Females per 1,000 Males)",
+    "pca_column_names": [
+      "TOT_F",
+      "TOT_M"
+    ],
+    "unit": "females_per_1000_males",
+    "kind": "derived",
+    "formula": "round((population.females / population.males) * 1000, 2)",
+    "null_rule": "Strictly null when population.males === 0 (never 0)."
+  },
+  {
+    "id": "derived_child_sex_ratio_0_6",
+    "path": "derived.child_sex_ratio_0_6",
+    "group": "derived",
+    "label": "Child Sex Ratio 0-6 Years (Females per 1,000 Males)",
+    "pca_column_names": [
+      "F_06",
+      "M_06"
+    ],
+    "unit": "females_per_1000_males",
+    "kind": "derived",
+    "formula": "round((population_0_6.females / population_0_6.males) * 1000, 2)",
+    "null_rule": "Strictly null when population_0_6.males === 0 (never 0)."
+  },
+  {
+    "id": "derived_effective_literacy_rate_pct",
+    "path": "derived.effective_literacy_rate_pct",
+    "group": "derived",
+    "label": "Effective Literacy Rate (Age 7+ Persons %)",
+    "pca_column_names": [
+      "P_LIT",
+      "TOT_P",
+      "P_06"
+    ],
+    "unit": "percent",
+    "kind": "derived",
+    "formula": "round((literates.persons / (population.persons - population_0_6.persons)) * 100, 2)",
+    "null_rule": "Strictly null when (population.persons - population_0_6.persons) === 0 (never 0)."
+  },
+  {
+    "id": "derived_male_literacy_rate_pct",
+    "path": "derived.male_literacy_rate_pct",
+    "group": "derived",
+    "label": "Effective Male Literacy Rate (Age 7+ Males %)",
+    "pca_column_names": [
+      "M_LIT",
+      "TOT_M",
+      "M_06"
+    ],
+    "unit": "percent",
+    "kind": "derived",
+    "formula": "round((literates.males / (population.males - population_0_6.males)) * 100, 2)",
+    "null_rule": "Strictly null when (population.males - population_0_6.males) === 0 (never 0)."
+  },
+  {
+    "id": "derived_female_literacy_rate_pct",
+    "path": "derived.female_literacy_rate_pct",
+    "group": "derived",
+    "label": "Effective Female Literacy Rate (Age 7+ Females %)",
+    "pca_column_names": [
+      "F_LIT",
+      "TOT_F",
+      "F_06"
+    ],
+    "unit": "percent",
+    "kind": "derived",
+    "formula": "round((literates.females / (population.females - population_0_6.females)) * 100, 2)",
+    "null_rule": "Strictly null when (population.females - population_0_6.females) === 0 (never 0)."
+  },
+  {
+    "id": "derived_worker_participation_rate_pct",
+    "path": "derived.worker_participation_rate_pct",
+    "group": "derived",
+    "label": "Worker Participation Rate (Total Workers / Total Population %)",
+    "pca_column_names": [
+      "TOT_WORK_P",
+      "TOT_P"
+    ],
+    "unit": "percent",
+    "kind": "derived",
+    "formula": "round((workers.total.persons / population.persons) * 100, 2)",
+    "null_rule": "Strictly null when population.persons === 0 (never 0)."
+  }
+]
