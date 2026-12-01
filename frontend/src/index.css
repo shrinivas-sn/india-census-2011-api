@@ -361,7 +361,17 @@ code {
   align-items: start;
 }
 
+.masthead-copy,
+.atlas-metrics,
+.atlas-left,
+.atlas-right,
+.guide-article,
+.detail-card {
+  min-width: 0;
+}
+
 .table-scroll {
+  max-width: 100%;
   overflow-x: auto;
   border: 1px solid var(--border);
   border-radius: 6px;
@@ -726,7 +736,8 @@ code {
   flex-wrap: wrap;
 }
 .kv-list dt { font-weight: 600; color: var(--muted); font-size: 0.86rem; }
-.kv-list dd { margin: 0; font-size: 0.89rem; }
+.kv-list dd { margin: 0; font-size: 0.89rem; max-width: 100%; }
+.kv-list .mono-cell { white-space: normal; overflow-wrap: anywhere; }
 .break-all { word-break: break-all; white-space: normal; }
 
 /* Footer */
@@ -764,7 +775,7 @@ code {
 }
 
 @media (max-width: 600px) {
-  .filter-bar, .state-grid, .ratios-grid {
+  .filter-bar, .state-grid, .ratios-grid, .atlas-metrics {
     grid-template-columns: minmax(0, 1fr);
   }
 }

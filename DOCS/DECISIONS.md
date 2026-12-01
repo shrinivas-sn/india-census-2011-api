@@ -45,5 +45,17 @@ Decisions for `india-census-2011-api`. Written before the code that follows them
 
 ## 2026-12-01 — Quality Gates & Verification Audit (Stage 4d & 4e)
 
-- `no-ai-slop` attempt 1: STARTED (fixing `57px` mobile horizontal overflow on `/` caused by missing `min-width: 0` on CSS Grid items `.atlas-left`/`.atlas-right` containing `.table-scroll`)
+- **`no-ai-slop` attempt 1: PASS** (fixed `57px` mobile horizontal overflow on `/` at `390x844` in `frontend/src/index.css` by adding `min-width: 0` on `.masthead-copy, .atlas-metrics, .atlas-left, .atlas-right, .guide-article, .detail-card`, `max-width: 100%` on `.table-scroll`, `.kv-list .mono-cell { white-space: normal; overflow-wrap: anywhere; }`, and stacking `.atlas-metrics` below `600px`).
+- **`no-ai-slop-writing` attempt 1: PASS** (audited `README.md`, `DOCS/DATA-NOTES.md`, `frontend/src/content/guidesData.js`, `frontend/src/content/pageMeta.js`, and `frontend/src/pages/DocsPage.jsx`; zero banned phrases, active voice, concrete dataset counts and GODL attribution).
+- **`security-review` attempt 1: PASS** (`app.disable('x-powered-by')`, `X-Content-Type-Options: nosniff`, `cors({ origin: '*' })`, `express-rate-limit` `100 req / 15 min / IP`, `Cache-Control: no-store` on `/health`/429/500, `/guides/:id` regex guard `^[a-z0-9-]+$`, `PlaygroundPage` `sanitizeRelativePath` blocks protocol-relative URLs, `ingest.js` uses `execFileSync` with no shell interpolation, zero secrets committed).
+- **`prod-bug-auditor` attempt 1: PASS** (8-dimension scorecard: Security Pass, Error Handling & Resilience Pass, Observability Pass, Test Coverage & CI Pass, Scalability/Performance Pass, Deployment Hygiene Pass, Data Integrity Pass, Docs/Operability Pass; 0 CONFIRMED/PLAUSIBLE defects after CSS overflow fix).
+- **Verification & Pipeline Probes:**
+  - `npm run verify`: PASS (`18/18` JS tests across 5 ingest+backend suites, `4/4` frontend tests, `1/1` dist build test, `verify:seo` `8 pages from the sitemap, 0 errors, 0 warnings`).
+  - `ingest\.venv\Scripts\python.exe -m unittest discover -s ingest/test -v`: `2/2` PASS.
+  - `manifest.js validate`: `valid: E:\OSC\api-projects\projects\india-census-2011-api\api.json`.
+  - Offline/local probes: `portal-routing-config` PASS, `docs-route-parity` PASS (`11` documented paths match `8` routes), `guide-claims` PASS, `guides-present` PASS (`3` guides), `unknown-path-json-404` PASS, `api-never-html` PASS (`9` API routes).
+- **Live Local Runtime & Chromium Playwright (`§4e`):**
+  - Protocol checks: `GET /` (`200` JSON or HTML by `Accept`, `CORS *`, `nosniff`), `GET /health` (`200`, `Cache-Control: no-store`), `GET /v1/districts?limit=9999` (`400 INVALID_PARAM`), `GET /v1/states/99` (`404 UNKNOWN_STATE`), `GET /v1/nonexistent` (`404` JSON `NOT_FOUND`), `GET /__missing_portal_page__` (`404` HTML), Senapati `272` (`479,148`, `senapati_reconciled: true`), New Delhi `094` (`rural.derived.sex_ratio: null`), plus `9/9` guide API paths (`200` JSON).
+  - Headless Chromium Playwright (`1280x800` desktop & `390x844` mobile) across all 8 routes + 404: `0px` horizontal overflow everywhere, `0` console/page/HTTP errors, interactive flows verified on `/` (Senapati search + `100_percent_urban` Rural `N/A (0 Rural pop)` pill), `/playground` (`New Delhi 094` JSON), `/guides` navigation, and `/status` (`Operational`, `37` source rows).
+- **Pending (Stage 5+):** Live deployment (Vercel), post-deploy `run-checks.js --stage production` + `prod-site-auditor`, `firecrawl-monitor`, and `public-apis` PR submission (stopped at `prod-audit-passed` per `api-idea-scout` §5).
 
