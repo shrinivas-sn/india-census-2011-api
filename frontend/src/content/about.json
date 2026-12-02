@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India Census 2011 Demographics API exists: Census 2011 figures for India, States/UTs and districts as JSON, who built it, and how to report issues.",
+  "problem": "Census 2011 Primary Census Abstract tables are published on data.gov.in as separate datasets. Comparing population, literacy or worker figures across districts means downloading and joining several files first.",
+  "whyBuilt": "I built this API so national, State/UT and district totals, each split into total, rural and urban, come back from one keyless request in one consistent shape.",
+  "audiences": [
+    "Researchers, students and journalists working with Indian demographics",
+    "Developers of dashboards and civic-tech tools",
+    "Analysts who need a 2011 baseline"
+  ],
+  "howMade": "The ingest step downloads the official Primary Census Abstract datasets of the Office of the Registrar General & Census Commissioner from data.gov.in, published under the Government Open Data License – India, and normalises them into one schema.",
+  "updated": "2026-12-02"
+}

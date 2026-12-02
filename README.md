@@ -43,3 +43,9 @@ npm --prefix frontend run verify:seo
 Code: MIT (see LICENSE). Data: Government Open Data License - India (GODL, data.gov.in/government-open-data-license-india): worldwide, royalty-free reuse and derivative services with dataset URI attribution
 
 Attribution: Source: Office of the Registrar General & Census Commissioner, India (ORGI), Ministry of Home Affairs, Government of India, published via Open Government Data Platform India (data.gov.in catalogs 90296, 95694, 166243) under the Government Open Data License - India (GODL).
+
+<!-- identity:start -->
+## Built by
+
+Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-census-2011-api.vercel.app/about).
+<!-- identity:end -->

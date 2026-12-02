@@ -1,0 +1,72 @@
+{
+  "_generated": "Do not edit. Written by api-projects/pipeline/identity/sync-identity.js from the master identity file and this repo's api.json.",
+  "person": {
+    "id": "https://www.shrinivasn.com/#person",
+    "name": "Shrinivas Nemagoudar",
+    "url": "https://www.shrinivasn.com/",
+    "sameAs": [
+      "https://github.com/shrinivas-sn"
+    ]
+  },
+  "contact": {
+    "primaryEmail": "contact@shrinivasn.com",
+    "secondaryEmail": "shrinusn2001@gmail.com",
+    "categories": [
+      {
+        "id": "bug",
+        "label": "Bug report",
+        "when": "An endpoint returns an error or wrong data, or the portal breaks.",
+        "fields": [
+          "Endpoint or page URL",
+          "Request you sent (full URL or curl)",
+          "What you expected",
+          "What you got (status code and response)",
+          "Date and time (IST)"
+        ]
+      },
+      {
+        "id": "feature",
+        "label": "Feature request",
+        "when": "You need an endpoint, filter, field or format the API does not offer yet.",
+        "fields": [
+          "What you are trying to do",
+          "Endpoint, filter or field you need",
+          "How you will use it"
+        ]
+      },
+      {
+        "id": "data",
+        "label": "Data gap or error",
+        "when": "A record is missing, outdated, or differs from the official source.",
+        "fields": [
+          "Record (code, name or ID)",
+          "What is wrong or missing",
+          "Official source link that shows the correct value"
+        ]
+      },
+      {
+        "id": "question",
+        "label": "Question or collaboration",
+        "when": "You want more information, help using the API, or to work together.",
+        "fields": [
+          "Who you are and what you are building (optional)",
+          "Your question"
+        ]
+      }
+    ]
+  },
+  "project": {
+    "slug": "india-census-2011",
+    "name": "India Census 2011 Demographics API",
+    "repo": "https://github.com/shrinivas-sn/india-census-2011-api",
+    "portal": "https://india-census-2011-api.vercel.app",
+    "sourceName": "Office of the Registrar General & Census Commissioner, India (ORGI) via data.gov.in",
+    "sourceUrl": "https://www.data.gov.in/catalog/primary-census-abstract-2011-india-and-states-0",
+    "sourceLicense": "Government Open Data License - India (GODL, data.gov.in/government-open-data-license-india): worldwide, royalty-free reuse and derivative services with dataset URI attribution",
+    "notProvided": [
+      "Sub-district (Tehsil/Taluk/CD Block), town, ward, or 600,000+ village-level PCA records (v1 is scoped to National, State/UT, and District totals)",
+      "Post-2011 administrative reorganizations (e.g. Telangana 2014, Ladakh 2019, or newly carved districts after 2011 Census)",
+      "Non-PCA Census tables (B-series migration, C-series religion/mother tongue/age single-year, H-series houselisting amenities)"
+    ]
+  }
+}

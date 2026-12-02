@@ -1,5 +1,6 @@
 {
   "name": "india-census-2011-api",
+  "author": "Shrinivas Nemagoudar (https://www.shrinivasn.com/)",
   "version": "0.1.0",
   "private": true,
   "type": "module",
