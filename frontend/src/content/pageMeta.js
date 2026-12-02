@@ -24,6 +24,11 @@ export const PAGE_META = {
     description:
       'Live /health probe, GODL-India catalog provenance, SHA-256 source spreadsheet digests, and Census 2011 PCA coverage counts.',
   },
+  '/about': {
+    title: 'About India Census 2011 Demographics API — why it exists and who built it',
+    description:
+      'Why the India Census 2011 Demographics API exists, who built it, how Census 2011 PCA data is processed, and how to report issues.',
+  },
 };
 
 export const NOT_FOUND_META = {
