@@ -7,6 +7,7 @@ import {
   CATALOG_95694_URL,
   GODL_GAZETTE_URL,
   GODL_LICENSE_URL,
+  SCOPE_NOTE,
 } from '../content/site.js';
 import snapshot from '../generated/snapshot.json' with { type: 'json' };
 import { useOrigin } from '../lib/site.jsx';
@@ -221,11 +222,8 @@ export default function DocsPage() {
         </ul>
       </section>
       <section className="panel">
-        <h2>Machine-Readable Specifications</h2>
-        <p>
-          Download the <a href="/openapi.json">OpenAPI 3.1 specification</a> (<code>/openapi.json</code>) or the{' '}
-          <a href="/llms.txt">LLMs index</a> (<code>/llms.txt</code>).
-        </p>
+        <h2>Coverage</h2>
+        <p>{SCOPE_NOTE}</p>
       </section>
     </div>
   );
