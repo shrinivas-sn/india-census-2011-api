@@ -48,4 +48,5 @@ Attribution: Source: Office of the Registrar General & Census Commissioner, Indi
 ## Built by
 
 Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-census-2011-api.vercel.app/about).
+More free India data APIs by Shrinivas Nemagoudar: [23 more on the About page](https://india-census-2011-api.vercel.app/about#more-apis).
 <!-- identity:end -->
