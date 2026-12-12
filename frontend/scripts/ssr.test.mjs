@@ -71,7 +71,7 @@ const plain = (html) =>
 
 test('SSR renders every primary route cleanly with exactly one h1 and real snapshot counts', () => {
   const checks = [
-    { route: '/', expected: 'India Census 2011 Demographics API' },
+    { route: '/', expected: 'India Census 2011 Population API (states and districts)' },
     { route: '/docs', expected: 'API Documentation' },
     { route: '/playground', expected: 'Interactive API Playground' },
     { route: '/guides', expected: String(snap.meta.counts.districts) },

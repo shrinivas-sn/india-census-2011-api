@@ -210,7 +210,7 @@ export default function HomePage() {
     <div className="container page-stack">
       <section className="atlas-masthead">
         <div className="masthead-copy">
-          <h1>India Census 2011 Demographics API</h1>
+          <h1>India Census 2011 Population API (states and districts)</h1>
           <p className="hero-lead">
             Keyless JSON access to India&apos;s 2011 Primary Census Abstract (PCA) across National, 35 State/UT, and
             640 District records for Total, Rural, and Urban strata under GODL-India.

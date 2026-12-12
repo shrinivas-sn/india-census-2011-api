@@ -1,8 +1,8 @@
 export const PAGE_META = {
   '/': {
-    title: 'India Census 2011 Demographics API — PCA Atlas',
+    title: 'India Census 2011 API — Free District Population Data',
     description:
-      'Free, keyless REST API for India Census 2011 Primary Census Abstract demographics across 35 States/UTs and 640 Districts (Total, Rural, Urban).',
+      'Free, keyless API for India Census 2011 population data: national, state and district totals with rural and urban splits, literacy and sex ratio.',
   },
   '/docs': {
     title: 'API Docs — India Census 2011 Demographics API',
