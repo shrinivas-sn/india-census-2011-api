@@ -9,6 +9,11 @@ export const PAGE_META = {
     description:
       'Endpoint reference, query parameters, error envelopes, derived ratio formulas, and GODL-India attribution for the /v1 Census 2011 REST API.',
   },
+  '/district-wise-population': {
+    title: 'Census 2011 District Wise Population — All States',
+    description:
+      'Census 2011 population for all 640 districts by state: total, rural, urban, literacy and sex ratio, with a CSV download. Free.',
+  },
   '/playground': {
     title: 'API Playground — India Census 2011 API',
     description:

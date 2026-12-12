@@ -216,7 +216,10 @@ export default function HomePage() {
             640 District records for Total, Rural, and Urban strata under GODL-India.
           </p>
           <div className="hero-actions">
-            <Link to="/playground" className="btn btn-primary">
+            <Link to="/district-wise-population" className="btn btn-primary">
+              Census 2011 district wise population data
+            </Link>
+            <Link to="/playground" className="btn btn-secondary">
               Open API Playground
             </Link>
             <Link to="/docs" className="btn btn-secondary">

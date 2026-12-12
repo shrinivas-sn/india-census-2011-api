@@ -85,6 +85,38 @@ const snapshot = {
 
 await fs.mkdir(path.dirname(outPath), { recursive: true });
 await fs.writeFile(outPath, `${JSON.stringify(snapshot, null, 2)}\n`);
+
+const fullList = {
+  meta: {
+    census_year: meta.census_year,
+    authority: meta.authority,
+    counts: {
+      states: states.length,
+      districts: districts.length,
+    },
+  },
+  states: states.map((s) => ({
+    state_code: s.state_code,
+    name: s.name,
+    district_count: s.district_count,
+  })),
+  districts: districts.map((d) => ({
+    district_code: d.district_code,
+    state_code: d.state_code,
+    state_name: d.state_name,
+    name: d.name,
+    total_pop: d.strata?.total?.population?.persons ?? null,
+    rural_pop: d.strata?.rural?.population?.persons ?? null,
+    urban_pop: d.strata?.urban?.population?.persons ?? null,
+    literacy_pct: d.strata?.total?.derived?.effective_literacy_rate_pct ?? null,
+    sex_ratio: d.strata?.total?.derived?.sex_ratio ?? null,
+  })),
+};
+
+await fs.writeFile(
+  path.join(frontendDir, 'src', 'generated', 'district-wise-population.json'),
+  `${JSON.stringify(fullList, null, 2)}\n`,
+);
 console.log(
   `[snapshot] Wrote ${states.length} states, ${sources.length} sources, ${indicators.length} indicators, ${featuredDistricts.length} featured districts (${districts.length} total).`,
 );
