@@ -53,7 +53,7 @@
     "targets": [
       {
         "repo": "public-apis/public-apis",
-        "pr": 9712,
+        "pr": 11028,
         "row": {
           "title": "India Census 2011 Demographics",
           "url": "https://india-census-2011-api.vercel.app/docs",
